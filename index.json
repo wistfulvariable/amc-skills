@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-04-20T00:00:00Z",
+  "updatedAt": "2026-06-30T04:29:47Z",
   "skills": [
     {
       "name": "hello-skill",
@@ -8,6 +8,13 @@
       "version": "1.0.0",
       "path": "skills/hello-skill",
       "tags": ["example"]
+    },
+    {
+      "name": "hermes-tweet",
+      "description": "Hermes Agent X/Twitter plugin guidance for read-first social research and explicitly gated posting actions.",
+      "version": "1.0.0",
+      "path": "skills/hermes-tweet",
+      "tags": ["hermes-agent", "x", "twitter", "social-media", "research"]
     }
   ]
 }
