@@ -1,13 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-04-20T00:00:00Z",
+  "updatedAt": "2026-09-11T06:54:32Z",
   "skills": [
     {
       "name": "hello-skill",
       "description": "Minimal example skill for catalog wiring",
       "version": "1.0.0",
       "path": "skills/hello-skill",
-      "tags": ["example"]
+      "tags": [
+        "example"
+      ]
+    },
+    {
+      "name": "beautify-site",
+      "description": "Make any website, page, or UI look genuinely designed — pins a design direction, fits components to it, layers motion, then strips every AI tell. Bold by default.",
+      "version": "1.0.0",
+      "path": "skills/beautify-site",
+      "tags": [
+        "design",
+        "frontend",
+        "ui",
+        "landing-page",
+        "motion"
+      ]
     }
   ]
 }
